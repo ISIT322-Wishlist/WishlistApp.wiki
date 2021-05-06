@@ -1,1 +1,27 @@
-Welcome to the WishlistApp wiki!
+<h2>Staffing</h2>
+
+<table>
+   <thead>
+     <th>Roles</th>
+     <th>Team Member - Primary</th>
+   </thead>
+   </tbody>
+       <tr>
+         <td>1.  <i>Lead</i></td>
+         <td>Dylan York</td>
+       </tr>
+       <tr>
+         <td>2.  <i>Scribe / Documentation</i></td>
+         <td>Britney O’Dell</td>
+       </tr>
+       <tr>
+         <td>3.  <i>Communication</i></td>
+         <td>Amber Dulz</td>
+       </tr>
+       <tr>
+         <td>4.  <i>Merge</i></td>
+         <td>Sam Carson</td>
+       </tr>
+   </tbody>
+</table>
+<br>
