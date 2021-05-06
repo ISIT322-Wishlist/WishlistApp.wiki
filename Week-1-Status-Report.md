@@ -38,6 +38,7 @@ see GitHub Projects tab
 
 <table>
    <thead>
+     <th>Task Name</th>
      <th>Task Complete %</th>
      <th>Notes</th>
    </thead>
@@ -45,16 +46,20 @@ see GitHub Projects tab
        <tr>
          <td></td>
          <td></td>
-       </tr>
-       <tr>
-         <td></td>
          <td></td>
        </tr>
        <tr>
          <td></td>
          <td></td>
+         <td></td>
        </tr>
        <tr>
+         <td></td>
+         <td></td>
+         <td></td>
+       </tr>
+       <tr>
+         <td></td>
          <td></td>
          <td></td>
        </tr>
