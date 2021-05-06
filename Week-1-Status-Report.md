@@ -25,6 +25,7 @@
        <tr>
          <td>4.  <i>Merge</i></td>
          <td>Sam Carson</td>
+         <td>Sam Carson</td>
        </tr>
    </tbody>
 </table>
