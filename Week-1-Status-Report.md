@@ -44,23 +44,13 @@ see GitHub Projects tab
    </thead>
    </tbody>
        <tr>
-         <td>SRS</td>
+         <td>SRS (Business Logic)</td>
          <td>100%</td>
          <td></td>
        </tr>
        <tr>
          <td>Team Charter</td>
          <td>100%</td>
-         <td></td>
-       </tr>
-       <tr>
-         <td></td>
-         <td></td>
-         <td></td>
-       </tr>
-       <tr>
-         <td></td>
-         <td></td>
          <td></td>
        </tr>
    </tbody>
