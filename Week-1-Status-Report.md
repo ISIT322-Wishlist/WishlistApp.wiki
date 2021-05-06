@@ -44,13 +44,13 @@ see GitHub Projects tab
    </thead>
    </tbody>
        <tr>
-         <td></td>
-         <td></td>
+         <td>SRS</td>
+         <td>100%</td>
          <td></td>
        </tr>
        <tr>
-         <td></td>
-         <td></td>
+         <td>Team Charter</td>
+         <td>100%</td>
          <td></td>
        </tr>
        <tr>
