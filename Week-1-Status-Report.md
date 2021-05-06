@@ -24,10 +24,11 @@
        </tr>
    </tbody>
 </table>
-<br>
+
 <h2>Work Breakdown Structure</h2>
 see GitHub Projects tab
 <br>
+
 <h2>Status Report</h2>
 
 <table>
