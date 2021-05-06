@@ -4,19 +4,23 @@
    <thead>
      <th>Roles</th>
      <th>Team Member - Primary</th>
+     <th>Team Member - Secondary</th>
    </thead>
    </tbody>
        <tr>
          <td>1.  <i>Lead</i></td>
          <td>Dylan York</td>
+         <td>Britney O’Dell</td>
        </tr>
        <tr>
          <td>2.  <i>Scribe / Documentation</i></td>
          <td>Britney O’Dell</td>
+         <td>Amber Dulz</td>
        </tr>
        <tr>
          <td>3.  <i>Communication</i></td>
          <td>Amber Dulz</td>
+         <td>Dylan York</td>
        </tr>
        <tr>
          <td>4.  <i>Merge</i></td>
@@ -57,3 +61,33 @@ see GitHub Projects tab
 </table>
 
 <h2>Team Retrospective</h2>
+
+<table>
+   <thead>
+     <th>What worked?</th>
+     <th>What didn't work?</th>
+     <th>Lessons Learned</th>
+   </thead>
+   </tbody>
+       <tr>
+         <td></td>
+         <td></td>
+         <td></td>
+       </tr>
+       <tr>
+         <td></td>
+         <td></td>
+         <td></td>
+       </tr>
+       <tr>
+         <td></td>
+         <td></td>
+         <td></td>
+       </tr>
+       <tr>
+         <td></td>
+         <td></td>
+         <td></td>
+       </tr>
+   </tbody>
+</table>
