@@ -66,17 +66,17 @@ see GitHub Projects tab
    </thead>
    </tbody>
        <tr>
-         <td></td>
-         <td></td>
-         <td></td>
-       </tr>
-       <tr>
-         <td></td>
+         <td>Completed SRS Business Logic as a Team</td>
          <td></td>
          <td></td>
        </tr>
        <tr>
+         <td>Completed Team Charter as a Team</td>
          <td></td>
+         <td></td>
+       </tr>
+       <tr>
+         <td>Assigned diagrams for team members to complete next week</td>
          <td></td>
          <td></td>
        </tr>
