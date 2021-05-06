@@ -25,3 +25,30 @@
    </tbody>
 </table>
 <br>
+<h2>Status Report</h2>
+
+<table>
+   <thead>
+     <th>Task Complete %</th>
+     <th>Notes</th>
+   </thead>
+   </tbody>
+       <tr>
+         <td></td>
+         <td></td>
+       </tr>
+       <tr>
+         <td></td>
+         <td></td>
+       </tr>
+       <tr>
+         <td></td>
+         <td></td>
+       </tr>
+       <tr>
+         <td></td>
+         <td></td>
+       </tr>
+   </tbody>
+</table>
+<br>
