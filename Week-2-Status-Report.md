@@ -60,12 +60,12 @@ see GitHub Projects tab
        </tr>
        <tr>
          <td>Polish Interface Design</td>
-         <td></td>
+         <td>0%</td>
          <td></td>
        </tr>
        <tr>
          <td>ERD Diagram</td>
-         <td></td>
+         <td>100%</td>
          <td></td>
        </tr>
        <tr>
