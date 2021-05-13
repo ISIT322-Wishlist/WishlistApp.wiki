@@ -80,7 +80,7 @@ see GitHub Projects tab
        </tr>
        <tr>
          <td>Develop App</td>
-         <td></td>
+         <td>0%</td>
          <td></td>
        </tr>
    </tbody>
