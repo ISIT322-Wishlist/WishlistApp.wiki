@@ -44,13 +44,43 @@ see GitHub Projects tab
    </thead>
    </tbody>
        <tr>
-         <td>SRS (Business Logic)</td>
+         <td>CRC</td>
          <td>100%</td>
          <td></td>
        </tr>
        <tr>
-         <td>Team Charter</td>
-         <td>100%</td>
+         <td>State Diagram</td>
+         <td></td>
+         <td></td>
+       </tr>
+       <tr>
+         <td>TOR Diagrams</td>
+         <td></td>
+         <td></td>
+       </tr>
+       <tr>
+         <td>Polish Interface Design</td>
+         <td></td>
+         <td></td>
+       </tr>
+       <tr>
+         <td>ERD Diagram</td>
+         <td></td>
+         <td></td>
+       </tr>
+       <tr>
+         <td>Sequence Diagram</td>
+         <td></td>
+         <td></td>
+       </tr>
+       <tr>
+         <td>Update SRS</td>
+         <td></td>
+         <td></td>
+       </tr>
+       <tr>
+         <td>Develop App</td>
+         <td></td>
          <td></td>
        </tr>
    </tbody>
