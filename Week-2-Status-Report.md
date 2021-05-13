@@ -74,8 +74,8 @@ see GitHub Projects tab
          <td></td>
        </tr>
        <tr>
-         <td>Update SRS</td>
-         <td></td>
+         <td>Update SRS (Diagrams)</td>
+         <td>100%</td>
          <td></td>
        </tr>
        <tr>
