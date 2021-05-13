@@ -70,7 +70,7 @@ see GitHub Projects tab
        </tr>
        <tr>
          <td>Sequence Diagram</td>
-         <td></td>
+         <td>100%</td>
          <td></td>
        </tr>
        <tr>
