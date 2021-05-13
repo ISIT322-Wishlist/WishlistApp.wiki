@@ -61,7 +61,7 @@ see GitHub Projects tab
        <tr>
          <td>Polish Interface Design</td>
          <td>0%</td>
-         <td></td>
+         <td>Planning to start this after initial project is working as expected</td>
        </tr>
        <tr>
          <td>ERD Diagram</td>
@@ -81,7 +81,7 @@ see GitHub Projects tab
        <tr>
          <td>Develop App</td>
          <td>0%</td>
-         <td></td>
+         <td>Planning to start this next week, team used this week to review and complete and remaining models for SRS</td>
        </tr>
    </tbody>
 </table>
