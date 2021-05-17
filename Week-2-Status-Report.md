@@ -60,8 +60,8 @@ see GitHub Projects tab
        </tr>
        <tr>
          <td>Polish Interface Design</td>
-         <td>0%</td>
-         <td>Planning to start this after initial project is working as expected</td>
+         <td>100%</td>
+         <td></td>
        </tr>
        <tr>
          <td>ERD Diagram</td>
