@@ -5,3 +5,6 @@ Welcome to the WishlistApp wiki!
 <br/>
 <a href="https://github.com/ISIT322-Wishlist/WishlistApp/wiki/Week-2-Status-Report">Week 2 Status Report</a>
 <br/>
+<a href="https://github.com/ISIT322-Wishlist/WishlistApp/wiki/Week-3-Status-Report">Week 3 Status Report</a>
+<br/>
+
