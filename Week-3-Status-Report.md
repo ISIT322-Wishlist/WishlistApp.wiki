@@ -44,38 +44,23 @@ see GitHub Projects tab
    </thead>
    </tbody>
        <tr>
-         <td>CRC</td>
-         <td>100%</td>
+         <td>Develop hardwareScanItems function POC</td>
+         <td>0%</td>
          <td></td>
        </tr>
        <tr>
-         <td>State Diagram</td>
-         <td>100%</td>
+         <td>Develop acceptInputFromScanner POC</td>
+         <td>0%</td>
          <td></td>
        </tr>
        <tr>
-         <td>TOR Diagrams</td>
-         <td>100%</td>
+         <td>Develop Home page</td>
+         <td>0%</td>
          <td></td>
        </tr>
        <tr>
-         <td>Polish Interface Design</td>
-         <td>100%</td>
-         <td></td>
-       </tr>
-       <tr>
-         <td>ERD Diagram</td>
-         <td>100%</td>
-         <td></td>
-       </tr>
-       <tr>
-         <td>Sequence Diagram</td>
-         <td>100%</td>
-         <td></td>
-       </tr>
-       <tr>
-         <td>Update SRS (Diagrams)</td>
-         <td>100%</td>
+         <td>Develop add new item UI</td>
+         <td>0%</td>
          <td></td>
        </tr>
        <tr>
