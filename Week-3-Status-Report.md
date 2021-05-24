@@ -81,12 +81,12 @@ see GitHub Projects tab
    </thead>
    </tbody>
        <tr>
-         <td>Completed remaining diagrams</td>
+         <td>Team split different responsibilities for this week</td>
          <td></td>
          <td></td>
        </tr>
        <tr>
-         <td>Reviewed and updated SRS to include new diagrams</td>
+         <td>Team is communicating and working really well together on the initial project implementation</td>
          <td></td>
          <td></td>
        </tr>
