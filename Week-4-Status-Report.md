@@ -54,13 +54,28 @@ see GitHub Projects tab
          <td></td>
        </tr>
        <tr>
-         <td>Develop Home page</td>
+         <td>Develop UI (Home page)</td>
          <td>0%</td>
          <td></td>
        </tr>
        <tr>
-         <td>Develop add new item UI</td>
-         <td>0%</td>
+         <td>Develop add item function</td>
+         <td>50%</td>
+         <td></td>
+       </tr>
+       <tr>
+         <td>Authentication</td>
+         <td>50%</td>
+         <td></td>
+       </tr>
+       <tr>
+         <td>Continue developing UI</td>
+         <td>50%</td>
+         <td></td>
+       </tr>
+       <tr>
+         <td>Call external API</td>
+         <td>50%</td>
          <td></td>
        </tr>
        <tr>
@@ -81,12 +96,12 @@ see GitHub Projects tab
    </thead>
    </tbody>
        <tr>
-         <td>Team split different responsibilities for this week</td>
+         <td>Team is making great progress with individual responsibilities</td>
          <td></td>
          <td></td>
        </tr>
        <tr>
-         <td>Team is communicating and working really well together on the initial project implementation</td>
+         <td>Team has been great about communicating weekly progress</td>
          <td></td>
          <td></td>
        </tr>
