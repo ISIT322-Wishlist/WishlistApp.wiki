@@ -44,14 +44,29 @@ see GitHub Projects tab
    </thead>
    </tbody>
        <tr>
-         <td>SRS (Business Logic)</td>
+         <td>Develop hardwareScanItems function POC</td>
          <td>100%</td>
          <td></td>
        </tr>
        <tr>
-         <td>Team Charter</td>
+         <td>Develop acceptInputFromScanner POC</td>
          <td>100%</td>
          <td></td>
+       </tr>
+       <tr>
+         <td>Develop Home page</td>
+         <td>0%</td>
+         <td></td>
+       </tr>
+       <tr>
+         <td>Develop add new item UI</td>
+         <td>0%</td>
+         <td></td>
+       </tr>
+       <tr>
+         <td>Develop App</td>
+         <td>0%</td>
+         <td>Planning to start this next week, team used this week to review and complete remaining models for SRS</td>
        </tr>
    </tbody>
 </table>
@@ -66,18 +81,13 @@ see GitHub Projects tab
    </thead>
    </tbody>
        <tr>
-         <td>Completed SRS Business Logic as a Team</td>
+         <td>Team split different responsibilities for this week</td>
          <td></td>
          <td></td>
        </tr>
        <tr>
-         <td>Completed Team Charter as a Team</td>
-         <td></td>
-         <td></td>
-       </tr>
-       <tr>
-         <td>Assigned diagrams for team members to complete next week</td>
-         <td></td>
+         <td>Team is communicating and working really well together on the initial project implementation</td>
+         <td>Team is continuously working hard on responsibilities</td>
          <td></td>
        </tr>
    </tbody>
