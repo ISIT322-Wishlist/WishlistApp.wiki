@@ -55,7 +55,7 @@ see GitHub Projects tab
        </tr>
        <tr>
          <td>Develop UI (Home page)</td>
-         <td>0%</td>
+         <td>100%</td>
          <td></td>
        </tr>
        <tr>
