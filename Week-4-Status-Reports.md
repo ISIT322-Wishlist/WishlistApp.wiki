@@ -87,7 +87,7 @@ see GitHub Projects tab
        </tr>
        <tr>
          <td>Team is communicating and working really well together on the initial project implementation</td>
-         <td>Team is continuously working hard on responsibilities</td>
+         <td></td>
          <td></td>
        </tr>
    </tbody>
