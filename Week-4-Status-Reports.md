@@ -66,7 +66,7 @@ see GitHub Projects tab
        <tr>
          <td>Develop App</td>
          <td>0%</td>
-         <td>Planning to start this next week, team used this week to review and complete remaining models for SRS</td>
+         <td>Everyone is working on there parts of the project and working on it, Hopefully next week we can start implementing parts of the programs together</td>
        </tr>
    </tbody>
 </table>
