@@ -101,7 +101,7 @@ see GitHub Projects tab
    </thead>
    </tbody>
        <tr>
-         <td>Team is making great progress with individual responsibilities</td>
+         <td>Team has made great progress with individual responsibilities</td>
          <td></td>
          <td></td>
        </tr>
@@ -109,6 +109,11 @@ see GitHub Projects tab
          <td>Team has been great about communicating weekly progress</td>
          <td></td>
          <td></td>
+       </tr>
+       <tr>
+         <td></td>
+         <td>Ran into a blocker integrating API call and barcode scanner code.</td>
+         <td>We are actively working towards a fix</td>
        </tr>
    </tbody>
 </table>
