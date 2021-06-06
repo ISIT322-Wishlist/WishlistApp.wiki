@@ -60,12 +60,12 @@ see GitHub Projects tab
        </tr>
        <tr>
          <td>Develop add item function</td>
-         <td>50%</td>
+         <td>100%</td>
          <td></td>
        </tr>
        <tr>
          <td>Authentication</td>
-         <td>50%</td>
+         <td>100%</td>
          <td></td>
        </tr>
        <tr>
@@ -75,6 +75,11 @@ see GitHub Projects tab
        </tr>
        <tr>
          <td>Call external API</td>
+         <td>50%</td>
+         <td></td>
+       </tr>
+       <tr>
+         <td>Work on presentation</td>
          <td>50%</td>
          <td></td>
        </tr>
