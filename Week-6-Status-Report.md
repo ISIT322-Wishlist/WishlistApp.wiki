@@ -70,11 +70,16 @@ see GitHub Projects tab
        </tr>
        <tr>
          <td>Continue developing UI</td>
-         <td>50%</td>
+         <td>100%</td>
          <td></td>
        </tr>
        <tr>
          <td>Call external API</td>
+         <td>100%</td>
+         <td></td>
+       </tr>
+       <tr>
+         <td>Work on Edit function for list</td>
          <td>50%</td>
          <td></td>
        </tr>
@@ -85,7 +90,7 @@ see GitHub Projects tab
        </tr>
        <tr>
          <td>Develop App</td>
-         <td>0%</td>
+         <td>50%</td>
          <td>Everyone is working on there parts of the project and working on it, Hopefully next week we can start implementing parts of the programs together</td>
        </tr>
    </tbody>
@@ -102,8 +107,8 @@ see GitHub Projects tab
    </tbody>
        <tr>
          <td>Team has made great progress with individual responsibilities</td>
-         <td>Ran into a blocker integrating API call and barcode scanner code</td>
-         <td>We are actively working towards a fix</td>
+         <td></td>
+         <td></td>
        </tr>
        <tr>
          <td>Team has been great about communicating weekly progress</td>
