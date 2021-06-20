@@ -96,25 +96,7 @@ see GitHub Projects tab
    </tbody>
 </table>
 
-<h2>Team Retrospective</h2>
 
-<table>
-   <thead>
-     <th>What worked?</th>
-     <th>What didn't work?</th>
-     <th>Lessons Learned</th>
-   </thead>
-   </tbody>
-       <tr>
-         <td>Team has made great progress with individual responsibilities</td>
-         <td></td>
-         <td></td>
-       </tr>
-       <tr>
-         <td>Team has been great about communicating weekly progress</td>
-         <td></td>
-         <td></td>
-       </tr>
 <h2>Staffing</h2>
 
 <table>
