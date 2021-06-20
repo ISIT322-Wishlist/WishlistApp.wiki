@@ -78,11 +78,7 @@ see GitHub Projects tab
          <td>100%</td>
          <td></td>
        </tr>
-       <tr>
-         <td>Work on Edit function for list</td>
-         <td>50%</td>
-         <td></td>
-       </tr>
+     
        <tr>
          <td>Work on presentation</td>
          <td>50%</td>
