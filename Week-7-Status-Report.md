@@ -80,7 +80,7 @@ see GitHub Projects tab
        </tr>
        <tr>
          <td>Work on Edit function for list</td>
-         <td>50%</td>
+         <td>100%</td>
          <td></td>
        </tr>
        <tr>
@@ -107,7 +107,7 @@ see GitHub Projects tab
    </tbody>
        <tr>
          <td>Team has made great progress with individual responsibilities</td>
-         <td></td>
+         <td>Team having issues merging code together</td>
          <td></td>
        </tr>
        <tr>
